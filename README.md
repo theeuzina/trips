@@ -21,6 +21,20 @@ The page is self-contained: `index.html` contains the layout and styling, and th
 - The first hero CTA scrolls to the investment section.
 - The remaining CTA buttons open the Mexico 2027 Calendly page.
 
+## [Lost and Found in Tokyo 2027](https://trips.theeuzina.com/tokyo/) ([docs/tokyo/](./docs/tokyo/))
+
+A hosted six-day Tokyo and Hakone trip, April 1–6, 2027. The page is self-contained: `index.html` contains the layout and styling, and the `assets/` directory contains its images and the hero lettering font.
+
+- The hero title is live text set in `assets/lost-found-display.woff2`, a font built from the campaign lettering. It only contains the letters in "Lost and Found in Tokyo"; anything else falls back to Manrope.
+- Headings use Manrope Light, self-hosted in `docs/assets/fonts/` (`manrope-light-latin*.woff2`, from Fontsource, SIL OFL).
+- Motion: the hero fades in on load, and sections rise in as they scroll into view (CSS scroll-driven animations, so browsers without support simply show everything). Visitors who ask for reduced motion get no animation.
+- Day 1, 2, 3, 4 and 5 photos, the after-dark photos and the yakitori alley photo are Unsplash placeholders, to be replaced with real trip photography.
+
+### Links
+
+- The first hero CTA ("Let's do Tokyo") scrolls to the itinerary.
+- Every other CTA opens Zina's Calendly. Its URL and the "spots left" count are set at the bottom of `index.html` (`CALENDLY_URL`, `SPOTS_LEFT`).
+
 ## [The Wild Within 2026](https://trips.theeuzina.com/safari/) ([docs/safari/](./docs/safari/))
 
 A conservation and wellness safari retreat at Amaya Lodge, Timbavati, South Africa. The page is a self-hosted copy of the original Gamma site (the-wild-within-clg5uxo.gamma.site), rebuilt as a self-contained `index.html` with its images in `assets/`.

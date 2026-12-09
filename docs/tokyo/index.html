@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lost and Found in Tokyo · EU Zina</title>
+<meta name="description" content="Five nights in Tokyo, a day in Hakone, and time to follow your own curiosity. A hosted EU Zina trip, April 1–6, 2027.">
+<meta name="theme-color" content="#061D20">
+<link rel="preload" href="assets/lost-found-display.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/dm-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/manrope-light-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" as="image" imagesrcset="assets/hero-rooftop-1000.webp 1000w, assets/hero-rooftop-1360.webp 1360w" imagesizes="100vw" fetchpriority="high">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<style>
+/* VOICE: a good host at night. IDEA: Tokyo seen through glass after dark. PICTURE: full-bleed night photography under frosted panels.
+   COLOUR: Tokyo Ink, Window Teal, Blush, Ivory, Mist, Amber. TYPE: custom lettering hero, Manrope Light headings, DM Sans body. LAYOUT: one job per section. */
+@font-face{font-family:"DM Sans";font-style:normal;font-weight:400 700;font-display:swap;src:url(/assets/fonts/dm-sans-latin-ext.woff2) format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:"DM Sans";font-style:normal;font-weight:400 700;font-display:swap;src:url(/assets/fonts/dm-sans-latin.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"Manrope";font-style:normal;font-weight:300;font-display:swap;src:url(/assets/fonts/manrope-light-latin-ext.woff2) format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:"Manrope";font-style:normal;font-weight:300;font-display:swap;src:url(/assets/fonts/manrope-light-latin.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Lost Found Display';src:url(assets/lost-found-display.woff2) format('woff2');font-display:block}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;color-scheme:dark}
+body{margin:0;background:#061D20;color:#F7EDD9;font-family:'DM Sans',system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:clip}
+img{max-width:100%}
+a{color:#F3A396}a:hover{color:#F7EDD9}
+a:focus-visible{outline:2px solid #F3A396;outline-offset:3px}
+.wrap{max-width:1360px;margin:0 auto;padding-left:clamp(20px,5vw,72px);padding-right:clamp(20px,5vw,72px)}
+.tokyo-hero-title{font-family:'Lost Found Display','Manrope',sans-serif;font-weight:400;line-height:.94;letter-spacing:-.02em}
+.hstroke{font-family:'Manrope',sans-serif;font-weight:300;text-shadow:.018em 0 0 currentColor}
+.eyebrow{margin:0;display:flex;align-items:center;gap:14px;font-size:12px;font-weight:650;letter-spacing:.22em;text-transform:uppercase;color:#B9CAC4}
+.eyebrow::before{content:"";width:40px;height:1px;background:#B9CAC4}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:52px;padding:0 28px;border-radius:999px;background:#F3A396;color:#061D20;text-decoration:none;font-size:15px;font-weight:650;transition:transform .35s ease,background .35s ease,box-shadow .35s ease}
+.btn:hover{color:#061D20;transform:translateY(-2px);box-shadow:0 10px 40px -10px rgba(243,163,150,.6)}
+.ghost{background:rgba(6,29,32,.25);border:1px solid rgba(243,163,150,.6);color:#F3A396;padding:0 26px}
+.ghost:hover{background:rgba(247,237,217,.12);color:#F7EDD9}
+.pill{display:inline-flex;align-items:center;gap:10px;min-height:44px;padding:10px 18px;border-radius:999px;background:rgba(215,139,70,.14);border:1px solid rgba(215,139,70,.5);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);font-size:13px;font-weight:650;letter-spacing:.1em;text-transform:uppercase;color:#F7EDD9}
+.dot{width:7px;height:7px;border-radius:50%;background:#D78B46;box-shadow:0 0 12px 2px rgba(215,139,70,.8);flex:none}
+.glass{position:relative;overflow:clip;border:1px solid rgba(247,237,217,.14);backdrop-filter:blur(22px) saturate(150%);-webkit-backdrop-filter:blur(22px) saturate(150%);box-shadow:0 40px 80px -30px rgba(0,0,0,.6)}
+.sheen{position:absolute;top:0;bottom:0;left:0;width:32%;background:linear-gradient(100deg,rgba(247,237,217,0),rgba(247,237,217,.07),rgba(247,237,217,0));pointer-events:none}
+.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.lead{font-size:18px;line-height:1.65;color:#B9CAC4}
+.lead p{margin:0}
+.card img,.frame img{transition:transform 1.4s cubic-bezier(.2,.7,.2,1)}.card:hover img,.frame:hover img{transform:scale(1.06)}
+.drift,.drift-hero{will-change:transform;backface-visibility:hidden}
+@keyframes drift{from{transform:scale(1.06)}to{transform:scale(1.14) translate3d(-2%,-1.5%,0)}}
+@keyframes drifthero{from{transform:scale(1)}to{transform:scale(1.05)}}
+@keyframes glow{0%,100%{opacity:.35}50%{opacity:.9}}
+@keyframes ticker{to{transform:translateX(-50%)}}
+@keyframes sheen{0%{transform:translateX(-120%)}60%,100%{transform:translateX(220%)}}
+@keyframes rise{from{opacity:0;transform:translateY(40px);filter:blur(6px)}to{opacity:1;transform:none;filter:none}}
+@keyframes riseg{from{opacity:0;transform:translateY(32px)}to{opacity:1;transform:none}}
+@keyframes cue{0%{transform:scaleY(0);transform-origin:top}45%{transform:scaleY(1);transform-origin:top}55%{transform:scaleY(1);transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
+@media (prefers-reduced-motion:no-preference){
+.in{animation:rise 1.2s cubic-bezier(.2,.7,.2,1) both}.d1{animation-delay:.1s}.d2{animation-delay:.3s}.d3{animation-delay:.5s}.d4{animation-delay:.7s}.d5{animation-delay:.9s}.d6{animation-delay:1.1s}
+.cue{animation:cue 2.6s ease-in-out infinite}.drift{animation:drift 28s ease-in-out infinite alternate}.drift-hero{animation:drifthero 30s ease-in-out infinite alternate}.glow{animation:glow 4s ease-in-out infinite}.ticker{animation:ticker 60s linear infinite}.sheen{animation:sheen 7s ease-in-out infinite}
+@supports (animation-timeline:view()){.rv,.rvg{animation:riseg linear both;animation-timeline:view();animation-range:entry 0% entry 90%}}}
+.prices{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr));gap:14px}
+.price{padding:22px 22px 20px;border-radius:20px;background:rgba(6,29,32,.45);border:1px solid rgba(247,237,217,.14)}
+.price p{margin:0}.plabel{font-size:12px;font-weight:650;letter-spacing:.14em;text-transform:uppercase;color:#B9CAC4}
+.pnum{font-family:'Manrope',sans-serif;font-weight:300;text-shadow:.018em 0 0 currentColor;font-size:clamp(44px,4.6vw,64px);line-height:1.05;letter-spacing:-.03em;color:#F3A396;margin-top:10px!important}
+.punit{font-size:15px;color:#B9CAC4}
+@media (max-width:720px){
+.hero{min-height:100svh!important;min-height:720px}.heroin{padding-top:120px!important;padding-bottom:72px!important;gap:22px!important}.hero-img{object-position:76% center!important}
+.navlinks,.cue-wrap{display:none!important}.logo{width:104px!important}.navcta{min-height:40px!important;padding:0 16px!important;font-size:13px!important}
+.sec-tall{min-height:0!important}.glass{backdrop-filter:blur(14px)!important;-webkit-backdrop-filter:blur(14px)!important}
+.btn{min-height:50px}.cta-row .btn,.cta-full{width:100%;justify-content:center}
+.lead{font-size:16.5px!important}.pad-top-lg{padding-top:0!important}
+.parea-fig{min-height:420px!important}.zina-fig{max-width:none!important}
+.drift,.drift-hero{animation:none!important;transform:scale(1.04)}
+.ticker{font-size:18px!important;gap:32px!important}
+}
+</style>
+</head>
+<body>
+
+<header style="position:sticky;top:0;z-index:50;height:0">
+<div class="wrap" style="max-width:none;display:flex;align-items:center;justify-content:space-between;gap:24px;padding-top:20px;padding-bottom:20px;background:linear-gradient(180deg,rgba(6,29,32,.78),rgba(6,29,32,0));backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)">
+<a href="#top" aria-label="EU Zina home" style="display:block;line-height:0"><img class="logo" src="assets/eu-zina-logo.svg" alt="EU Zina" width="128" height="40" style="width:128px;height:auto;display:block"></a>
+<nav style="display:flex;align-items:center;gap:28px">
+<a class="navlinks" href="#itinerary" style="color:#F7EDD9;text-decoration:none;font-size:14px;font-weight:650;letter-spacing:.08em;text-transform:uppercase">Itinerary</a>
+<a class="btn navcta" data-cal href="https://calendly.com/zinawilde/mexico-2027?utm_source=tokyo_landing&amp;utm_medium=website" target="_blank" rel="noopener" style="min-height:44px;padding:0 22px;font-size:14px;letter-spacing:.04em">Join the trip</a>
+</nav>
+</div>
+</header>
+
+<main>
+<section id="top" class="hero" style="position:relative;min-height:clamp(640px,56.25vw,940px);display:flex;align-items:flex-end;overflow:clip">
+<img class="bg drift-hero hero-img" src="assets/hero-rooftop-1000.webp" srcset="assets/hero-rooftop-1000.webp 1000w, assets/hero-rooftop-1360.webp 1360w" sizes="100vw" width="1360" height="768" alt="Friends talking over drinks at a rooftop bar with Tokyo Tower lit up behind them" fetchpriority="high" style="object-position:55% center;transform-origin:70% 50%">
+<div aria-hidden="true" style="position:absolute;inset:0;background:linear-gradient(90deg,rgba(6,29,32,.94) 0%,rgba(6,29,32,.7) 34%,rgba(6,29,32,.12) 70%,rgba(6,29,32,0) 100%)"></div>
+<div aria-hidden="true" style="position:absolute;inset:0;background:linear-gradient(0deg,#061D20 0%,rgba(6,29,32,0) 38%)"></div>
+<svg aria-hidden="true" style="position:absolute;inset:0;width:100%;height:100%;opacity:.09;mix-blend-mode:overlay;pointer-events:none"><filter id="grain"><feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" stitchTiles="stitch"/></filter><rect width="100%" height="100%" filter="url(#grain)"/></svg>
+<div class="wrap heroin" style="position:relative;width:100%;padding-top:120px;padding-bottom:110px;display:flex;flex-direction:column;gap:28px">
+<p class="in d1" style="margin:0;display:flex;align-items:center;gap:12px;font-size:13px;font-weight:650;letter-spacing:.2em;text-transform:uppercase;color:#B9CAC4"><span class="glow" style="width:8px;height:8px;border-radius:50%;background:#D78B46;box-shadow:0 0 14px 3px rgba(215,139,70,.7)"></span>Tokyo, Japan · Spring 2027</p>
+<h1 class="tokyo-hero-title" style="margin:0;font-size:clamp(50px,8vw,116px);color:#F3A396;max-width:9ch"><span class="in d2" style="display:block">Lost and</span><span class="in d3" style="display:block">Found in</span><span class="in d4" style="display:block">Tokyo</span></h1>
+<p class="in d5" style="margin:0;max-width:460px;font-size:clamp(17px,1.5vw,20px);line-height:1.5">Five nights in Tokyo, a day in Hakone, and time to follow your own curiosity.</p>
+<div class="in d6" style="display:flex;flex-wrap:wrap;align-items:center;gap:14px">
+<a class="btn cta-full" href="#itinerary">Let’s do Tokyo<svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M8 3v10M3.5 8.5 8 13l4.5-4.5"/></svg></a>
+<div class="pill"><span class="dot glow" aria-hidden="true"></span><span><span data-spots>10</span> spots left</span></div>
+</div>
+</div>
+<div class="cue-wrap" aria-hidden="true" style="position:absolute;left:50%;bottom:28px;width:1px;height:60px;background:rgba(247,237,217,.14);overflow:clip"><div class="cue" style="width:1px;height:100%;background:#F3A396"></div></div>
+</section>
+
+<div aria-hidden="true" style="border-top:1px solid rgba(185,202,196,.16);border-bottom:1px solid rgba(185,202,196,.16);overflow:clip;padding:18px 0">
+<div class="ticker" style="display:flex;width:max-content;gap:48px;font-family:'Manrope',sans-serif;font-weight:300;font-size:22px;letter-spacing:.04em;color:#B9CAC4;white-space:nowrap"><span>Asakusa</span><span style="color:#D78B46">✦</span><span>Sensō-ji</span><span style="color:#D78B46">✦</span><span>Lake Ashi</span><span style="color:#D78B46">✦</span><span>Ōwakudani</span><span style="color:#D78B46">✦</span><span>Harajuku</span><span style="color:#D78B46">✦</span><span>Meiji Jingu</span><span style="color:#D78B46">✦</span><span>Shibuya</span><span style="color:#D78B46">✦</span><span>Ryogoku</span><span style="color:#D78B46">✦</span><span>Asakusa</span><span style="color:#D78B46">✦</span><span>Sensō-ji</span><span style="color:#D78B46">✦</span><span>Lake Ashi</span><span style="color:#D78B46">✦</span><span>Ōwakudani</span><span style="color:#D78B46">✦</span><span>Harajuku</span><span style="color:#D78B46">✦</span><span>Meiji Jingu</span><span style="color:#D78B46">✦</span><span>Shibuya</span><span style="color:#D78B46">✦</span><span>Ryogoku</span><span style="color:#D78B46">✦</span></div>
+</div>
+
+<section class="sec-tall" style="position:relative;min-height:880px;display:flex;align-items:center;overflow:clip">
+<img class="bg drift" src="assets/mirrored-escalator-1000.webp" srcset="assets/mirrored-escalator-1000.webp 1000w, assets/mirrored-escalator-1200.webp 1200w" sizes="100vw" width="1200" height="854" decoding="async" alt="A traveler walking down a mirrored glass escalator into a Tokyo street" loading="lazy" style="object-position:center 55%">
+<div aria-hidden="true" style="position:absolute;inset:0;background:linear-gradient(90deg,rgba(6,29,32,.9) 0%,rgba(6,29,32,.62) 50%,rgba(6,29,32,.3) 100%)"></div>
+<div aria-hidden="true" style="position:absolute;inset:0;background:linear-gradient(180deg,#061D20 0%,rgba(6,29,32,0) 18%,rgba(6,29,32,0) 82%,#0D3034 100%)"></div>
+<div class="wrap" style="position:relative;width:100%;padding-top:clamp(96px,12vw,160px);padding-bottom:clamp(96px,12vw,160px)">
+<div class="glass rvg" style="max-width:1080px;display:flex;flex-wrap:wrap;gap:32px 72px;padding:clamp(28px,4vw,56px);border-radius:28px;background:rgba(6,29,32,.58)">
+<span class="sheen" aria-hidden="true"></span>
+<div style="position:relative;flex:1 1 400px;display:flex;flex-direction:column;gap:24px">
+<p class="eyebrow">The invitation</p>
+<h2 class="hstroke" style="margin:0;font-size:clamp(34px,4.2vw,58px);line-height:1.08;letter-spacing:-.02em">You don’t need another reason to go to Japan. You just need to pick a date.</h2>
+</div>
+<div class="lead pad-top-lg" style="position:relative;flex:1 1 360px;display:flex;flex-direction:column;gap:22px;padding-top:52px;color:#D4DED9">
+<p>You already have the places saved. The little restaurant someone told you about. The streets you want to walk after dark. Maybe you’ve even looked at flights, then closed the tab when nobody else could make the dates work.</p>
+<p style="color:#F7EDD9">Picture your first night instead. You’ve checked in, changed out of your plane clothes, and gone out for your first taste of Tokyo. There are people to meet and a city just outside the door. After all that time thinking about it, you’re finally here.</p>
+<div style="padding-top:6px"><a class="btn ghost cta-full" data-cal href="https://calendly.com/zinawilde/mexico-2027?utm_source=tokyo_landing&amp;utm_medium=website" target="_blank" rel="noopener">Pick a date with Zina<svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 8h10M8.5 3.5 13 8l-4.5 4.5"/></svg></a></div>
+</div>
+</div>
+</div>
+</section>
+
+<section id="itinerary" style="background:#0D3034">
+<div class="wrap" style="padding-top:clamp(88px,10vw,140px);padding-bottom:clamp(88px,10vw,140px);display:flex;flex-direction:column;gap:56px">
+<div class="rv" style="display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:24px">
+<div style="display:flex;flex-direction:column;gap:20px">
+<p class="eyebrow">The itinerary</p>
+<h2 class="hstroke" style="margin:0;font-size:clamp(38px,5vw,72px);line-height:1;letter-spacing:-.025em">Six days in Japan.</h2>
+</div>
+<p style="margin:0;font-size:13px;font-weight:650;letter-spacing:.14em;text-transform:uppercase;color:#B9CAC4">April 1–6, 2027 · Tokyo + Hakone</p>
+</div>
+<div id="days" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:24px">
+<article class="card rv" style="display:flex;flex-direction:column;border-radius:22px;overflow:clip;background:rgba(6,29,32,.55);border:1px solid rgba(247,237,217,.1)">
+<div style="position:relative;height:240px;overflow:clip"><img src="assets/red-lanterns-night-700.webp" srcset="assets/red-lanterns-night-700.webp 700w, assets/red-lanterns-night-1200.webp 1200w" sizes="(max-width:760px) calc(100vw - 40px), 420px" width="1800" height="1200" alt="Lanterns glowing along a Tokyo street at night" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover;object-position:center;display:block"><div aria-hidden="true" style="position:absolute;inset:0;background:linear-gradient(0deg,rgba(6,29,32,.85),rgba(6,29,32,0) 60%)"></div><span style="position:absolute;left:20px;bottom:16px;font-size:12px;font-weight:650;letter-spacing:.16em;text-transform:uppercase">Tokyo after dark</span></div>
+<div style="display:flex;flex-direction:column;gap:10px;padding:24px 24px 28px"><p style="margin:0;font-size:12px;font-weight:650;letter-spacing:.2em;text-transform:uppercase;color:#D78B46">Day 1</p><h3 style="margin:0;font-size:24px;font-weight:500;line-height:1.2">Your first night in Tokyo</h3><p style="margin:0;font-size:16px;line-height:1.55;color:#B9CAC4">Check in, take a breath, and join the group for a welcome evening and a first taste of the city.</p></div>
+</article>
+<article class="card rv" style="display:flex;flex-direction:column;border-radius:22px;overflow:clip;background:rgba(6,29,32,.55);border:1px solid rgba(247,237,217,.1)">
+<div style="position:relative;height:240px;overflow:clip"><img src="assets/sensoji-pagoda-700.webp" srcset="assets/sensoji-pagoda-700.webp 700w, assets/sensoji-pagoda-1200.webp 1200w" sizes="(max-width:760px) calc(100vw - 40px), 420px" width="1800" height="2400" alt="The five-storied pagoda at Sensō-ji, Asakusa" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover;object-position:center 30%;display:block"><div aria-hidden="true" style="position:absolute;inset:0;background:linear-gradient(0deg,rgba(6,29,32,.85),rgba(6,29,32,0) 60%)"></div><span style="position:absolute;left:20px;bottom:16px;font-size:12px;font-weight:650;letter-spacing:.16em;text-transform:uppercase">Asakusa</span></div>
+<div style="display:flex;flex-direction:column;gap:10px;padding:24px 24px 28px"><p style="margin:0;font-size:12px;font-weight:650;letter-spacing:.2em;text-transform:uppercase;color:#D78B46">Day 2</p><h3 style="margin:0;font-size:24px;font-weight:500;line-height:1.2">Asakusa and a spring garden</h3><p style="margin:0;font-size:16px;line-height:1.55;color:#B9CAC4">Visit Sensō-ji, browse the shops around it, and taste what’s cooking along the way. Make time for a garden, with blossom viewing if the timing is right.</p></div>
+</article>
+<article class="card rv" style="display:flex;flex-direction:column;border-radius:22px;overflow:clip;background:rgba(6,29,32,.55);border:1px solid rgba(247,237,217,.1)">
+<div style="position:relative;height:240px;overflow:clip"><img src="assets/hakone-torii-700.webp" srcset="assets/hakone-torii-700.webp 700w, assets/hakone-torii-1200.webp 1200w" sizes="(max-width:760px) calc(100vw - 40px), 420px" width="1800" height="2700" alt="A red torii gate on the shore of Lake Ashi in Hakone" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover;object-position:center 45%;display:block"><div aria-hidden="true" style="position:absolute;inset:0;background:linear-gradient(0deg,rgba(6,29,32,.85),rgba(6,29,32,0) 60%)"></div><span style="position:absolute;left:20px;bottom:16px;font-size:12px;font-weight:650;letter-spacing:.16em;text-transform:uppercase">Lake Ashi</span></div>
+<div style="display:flex;flex-direction:column;gap:10px;padding:24px 24px 28px"><p style="margin:0;font-size:12px;font-weight:650;letter-spacing:.2em;text-transform:uppercase;color:#D78B46">Day 3</p><h3 style="margin:0;font-size:24px;font-weight:500;line-height:1.2">A day in Hakone</h3><p style="margin:0;font-size:16px;line-height:1.55;color:#B9CAC4">Trade the city for Lake Ashi and the mountains around it. The plan takes you across the lake and up the ropeway toward Ōwakudani, with Mount Fuji views if the weather cooperates.</p></div>
+</article>
+<article class="card rv" style="display:flex;flex-direction:column;border-radius:22px;overflow:clip;background:rgba(6,29,32,.55);border:1px solid rgba(247,237,217,.1)">
+<div style="position:relative;height:240px;overflow:clip"><img src="assets/shibuya-crossing-night-700.webp" srcset="assets/shibuya-crossing-night-700.webp 700w, assets/shibuya-crossing-night-1200.webp 1200w" sizes="(max-width:760px) calc(100vw - 40px), 420px" width="1800" height="1200" alt="Shibuya crossing lit up at night" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover;object-position:center;display:block"><div aria-hidden="true" style="position:absolute;inset:0;background:linear-gradient(0deg,rgba(6,29,32,.85),rgba(6,29,32,0) 60%)"></div><span style="position:absolute;left:20px;bottom:16px;font-size:12px;font-weight:650;letter-spacing:.16em;text-transform:uppercase">Shibuya</span></div>
+<div style="display:flex;flex-direction:column;gap:10px;padding:24px 24px 28px"><p style="margin:0;font-size:12px;font-weight:650;letter-spacing:.2em;text-transform:uppercase;color:#D78B46">Day 4</p><h3 style="margin:0;font-size:24px;font-weight:500;line-height:1.2">Shibuya after dark</h3><p style="margin:0;font-size:16px;line-height:1.55;color:#B9CAC4">Walk through Harajuku and Meiji Jingu, then cross Shibuya as the lights come on. The evening plan is to see Tokyo from above at New York Bar, subject to access.</p></div>
+</article>
+<article class="card rv" style="display:flex;flex-direction:column;border-radius:22px;overflow:clip;background:rgba(6,29,32,.55);border:1px solid rgba(247,237,217,.1)">
+<div style="position:relative;height:240px;overflow:clip"><img src="assets/side-street-dusk-700.webp" srcset="assets/side-street-dusk-700.webp 700w, assets/side-street-dusk-1200.webp 1200w" sizes="(max-width:760px) calc(100vw - 40px), 420px" width="1800" height="2700" alt="A narrow Tokyo side street at dusk" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover;object-position:center 60%;display:block"><div aria-hidden="true" style="position:absolute;inset:0;background:linear-gradient(0deg,rgba(6,29,32,.85),rgba(6,29,32,0) 60%)"></div><span style="position:absolute;left:20px;bottom:16px;font-size:12px;font-weight:650;letter-spacing:.16em;text-transform:uppercase">Ryogoku</span></div>
+<div style="display:flex;flex-direction:column;gap:10px;padding:24px 24px 28px"><p style="margin:0;font-size:12px;font-weight:650;letter-spacing:.2em;text-transform:uppercase;color:#D78B46">Day 5</p><h3 style="margin:0;font-size:24px;font-weight:500;line-height:1.2">Ryogoku and one more night together</h3><p style="margin:0;font-size:16px;line-height:1.55;color:#B9CAC4">Spend time in the neighborhood at the heart of Tokyo’s sumo culture. Meet up again for the farewell evening and karaoke. Stadium access depends on availability.</p></div>
+</article>
+<article class="card rv" style="display:flex;flex-direction:column;border-radius:22px;overflow:clip;background:rgba(6,29,32,.55);border:1px solid rgba(247,237,217,.1)">
+<div style="position:relative;height:240px;overflow:clip"><img src="assets/plane-mount-fuji-700.webp" srcset="assets/plane-mount-fuji-700.webp 700w, assets/plane-mount-fuji-1200.webp 1200w" sizes="(max-width:760px) calc(100vw - 40px), 420px" width="2352" height="1760" alt="A plane climbing past Mount Fuji at sunset" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover;object-position:center 42%;display:block"><div aria-hidden="true" style="position:absolute;inset:0;background:linear-gradient(0deg,rgba(6,29,32,.85),rgba(6,29,32,0) 60%)"></div><span style="position:absolute;left:20px;bottom:16px;font-size:12px;font-weight:650;letter-spacing:.16em;text-transform:uppercase">Tokyo, one last look</span></div>
+<div style="display:flex;flex-direction:column;gap:10px;padding:24px 24px 28px"><p style="margin:0;font-size:12px;font-weight:650;letter-spacing:.2em;text-transform:uppercase;color:#D78B46">Day 6</p><h3 style="margin:0;font-size:24px;font-weight:500;line-height:1.2">Heading home</h3><p style="margin:0;font-size:16px;line-height:1.55;color:#B9CAC4">Check out and make your way to the airport. Have one last coffee if your flight gives you time.</p></div>
+</article>
+</div>
+<div class="rv"><a class="btn ghost cta-full" data-cal href="https://calendly.com/zinawilde/mexico-2027?utm_source=tokyo_landing&amp;utm_medium=website" target="_blank" rel="noopener">Come to Tokyo<svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 8h10M8.5 3.5 13 8l-4.5 4.5"/></svg></a></div>
+</div>
+</section>
+
+<section class="wrap" style="padding-top:clamp(96px,12vw,168px);padding-bottom:clamp(96px,12vw,168px);display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:clamp(40px,5vw,80px);align-items:start">
+<div class="rv" style="display:flex;flex-direction:column;gap:22px">
+<p class="eyebrow">The people</p>
+<h2 class="hstroke" style="margin:0;font-size:clamp(36px,3.8vw,54px);line-height:1.06;letter-spacing:-.02em">Come alone.<br>You won’t be alone for long.</h2>
+</div>
+<div class="rv" style="align-self:stretch;display:flex;padding:0 16px 16px 0">
+<figure class="frame parea-fig" style="flex:1;margin:0;position:relative;min-height:560px;border-radius:20px;overflow:clip;transform:rotate(-1.5deg);box-shadow:14px 16px 0 #D78B46"><img class="bg" src="assets/eu-zina-people-700.webp" srcset="assets/eu-zina-people-700.webp 700w, assets/eu-zina-people-1200.webp 1200w" sizes="(max-width:700px) calc(100vw - 40px), 30vw" width="1200" height="1600" decoding="async" alt="EU Zina travelers gathered around a long table" loading="lazy"></figure>
+</div>
+<div class="rv lead" style="display:flex;flex-direction:column;gap:18px;font-size:17px">
+<p style="font-family:'Manrope',sans-serif;font-weight:300;text-shadow:.018em 0 0 currentColor;font-size:clamp(72px,8vw,112px);line-height:.9;letter-spacing:-.04em;color:#F7EDD9">80%</p>
+<p style="color:#F7EDD9">of EU Zina travelers come solo. That's part of what makes these trips work.</p>
+<p>You arrive without your usual people, routines, or the version of yourself everyone back home already knows. Then you sit down for dinner with 10 strangers.</p>
+<p>You explore together. Eat together. Dance together. Get a little lost together. Laugh when something inevitably doesn't go according to plan. Somewhere along the way, they stop feeling like strangers.</p>
+<p>Previous EU Zina travelers have become close friends, roommates and repeat travel companions.</p>
+<div style="margin-top:22px;padding-top:28px;border-top:1px solid rgba(247,237,217,.22);display:flex;flex-direction:column;gap:12px">
+<span style="font-size:12px;font-weight:650;letter-spacing:.22em;text-transform:uppercase;color:#B9CAC4">There's a Greek word for this</span>
+<h3 style="margin:0;font-family:'Manrope',sans-serif;font-weight:300;text-shadow:.02em 0 0 currentColor;font-size:clamp(56px,6.4vw,100px);line-height:1;letter-spacing:-.03em;color:#F3A396">PAREA.</h3>
+<p style="color:#F7EDD9">A group of friends who gather to share life, food, conversation and experiences. You can't manufacture it. <strong style="font-weight:650">You can put yourself somewhere it has a chance to happen.</strong></p>
+</div>
+<div style="padding-top:10px"><a class="btn ghost cta-full" data-cal href="https://calendly.com/zinawilde/mexico-2027?utm_source=tokyo_landing&amp;utm_medium=website" target="_blank" rel="noopener">Meet your parea<svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 8h10M8.5 3.5 13 8l-4.5 4.5"/></svg></a></div>
+</div>
+</section>
+
+<section style="position:relative;background:#0D3034;overflow:clip">
+<div aria-hidden="true" class="glow" style="position:absolute;width:520px;height:520px;right:-140px;top:-120px;border-radius:50%;background:radial-gradient(circle,rgba(215,139,70,.22),rgba(215,139,70,0) 70%)"></div>
+<div class="wrap" style="position:relative;padding-top:clamp(96px,12vw,160px);padding-bottom:clamp(96px,12vw,160px);display:flex;flex-direction:column;gap:56px">
+<div style="display:flex;flex-wrap:wrap;gap:32px 88px">
+<div class="rv" style="flex:1 1 420px;display:flex;flex-direction:column;gap:22px">
+<p class="eyebrow">The table / After dark</p>
+<h2 class="hstroke" style="margin:0;font-size:clamp(36px,4.6vw,64px);line-height:1.04;letter-spacing:-.025em">Evenings worth getting dressed for.</h2>
+</div>
+<p class="rv lead pad-top-lg" style="flex:1 1 380px;margin:0;padding-top:44px">Part of the pleasure of Tokyo is how much a day can change after dinner. You’ve been on your feet since the afternoon. Now you’re at a table with people comparing what they found. Later, you’re looking at the lights from above the city, or hearing someone from dinner take the mic at karaoke. These are the nights you’ll be telling people about when you get home.</p>
+</div>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));gap:24px">
+<figure class="frame rv" style="margin:0;display:flex;flex-direction:column;gap:12px"><div style="position:relative;height:clamp(300px,34vw,480px);border-radius:22px;overflow:clip"><img src="assets/shibuya-crossing-night-700.webp" srcset="assets/shibuya-crossing-night-700.webp 700w, assets/shibuya-crossing-night-1200.webp 1200w" sizes="(max-width:860px) calc(100vw - 40px), 50vw" width="1800" height="1200" decoding="async" alt="Shibuya at night" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block"></div><figcaption style="font-size:13px;letter-spacing:.04em;color:#B9CAC4">Shibuya</figcaption></figure>
+<figure class="frame rv" style="margin:0;display:flex;flex-direction:column;gap:12px"><div style="position:relative;height:clamp(300px,34vw,480px);border-radius:22px;overflow:clip"><img src="assets/asakusa-blossom-700.webp" srcset="assets/asakusa-blossom-700.webp 700w, assets/asakusa-blossom-1200.webp 1200w" sizes="(max-width:860px) calc(100vw - 40px), 50vw" width="1800" height="1011" decoding="async" alt="Cherry blossoms in front of a pagoda in Asakusa" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block"></div><figcaption style="font-size:13px;letter-spacing:.04em;color:#B9CAC4">Asakusa, Tokyo</figcaption></figure>
+</div>
+<div class="rv"><a class="btn ghost cta-full" data-cal href="https://calendly.com/zinawilde/mexico-2027?utm_source=tokyo_landing&amp;utm_medium=website" target="_blank" rel="noopener">Come out with us<svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 8h10M8.5 3.5 13 8l-4.5 4.5"/></svg></a></div>
+</div>
+</section>
+
+<section class="sec-tall" style="position:relative;min-height:760px;display:flex;align-items:center;overflow:clip">
+<img class="bg drift" src="assets/yakitori-alley-1000.webp" srcset="assets/yakitori-alley-1000.webp 1000w, assets/yakitori-alley-1800.webp 1800w" sizes="100vw" width="1800" height="1200" decoding="async" alt="A lantern-lit alley in Tokyo at night" loading="lazy">
+<div aria-hidden="true" style="position:absolute;inset:0;background:linear-gradient(90deg,rgba(6,29,32,.2),rgba(6,29,32,.55) 55%,rgba(6,29,32,.85))"></div>
+<div class="wrap" style="position:relative;width:100%;padding-top:96px;padding-bottom:96px;display:flex;justify-content:flex-end">
+<div class="glass rvg" style="max-width:560px;display:flex;flex-direction:column;gap:22px;padding:clamp(28px,4vw,48px);border-radius:28px;background:rgba(6,29,32,.5)">
+<span class="sheen" aria-hidden="true"></span>
+<p class="eyebrow">Outside the comfort zone</p>
+<h2 class="hstroke" style="margin:0;font-size:clamp(34px,4vw,54px);line-height:1.05;letter-spacing:-.025em">Leave an afternoon to yourself.</h2>
+<p style="margin:0;font-size:18px;line-height:1.65">A sushi lunch turns into a walk. You spot something in a shop window and go in. Later, find one of Tokyo’s vinyl listening bars, order a drink, and stay for the next record. Or meet back up with the group and see where the night takes you. We’ll show you where there’s time for those detours and when to meet back up.</p>
+<div><a class="btn ghost cta-full" data-cal href="https://calendly.com/zinawilde/mexico-2027?utm_source=tokyo_landing&amp;utm_medium=website" target="_blank" rel="noopener">Do something outside the box<svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 8h10M8.5 3.5 13 8l-4.5 4.5"/></svg></a></div>
+</div>
+</div>
+</section>
+
+<section class="wrap" style="padding-top:clamp(96px,12vw,168px);padding-bottom:clamp(96px,12vw,168px);display:flex;flex-wrap:wrap;align-items:center;gap:56px 96px">
+<figure class="frame rv zina-fig" style="flex:1 1 360px;max-width:520px;margin:0;display:flex;flex-direction:column;gap:14px">
+<div style="position:relative;border-radius:24px;overflow:clip;aspect-ratio:4/5;border:1px solid rgba(247,237,217,.1)"><img src="assets/zina-wilde-700.webp" srcset="assets/zina-wilde-700.webp 700w, assets/zina-wilde-1200.webp 1200w" sizes="(max-width:900px) calc(100vw - 40px), 520px" width="1336" height="1999" decoding="async" alt="Portrait of Zina Wilde" loading="lazy" style="width:100%;height:100%;object-fit:cover;object-position:center 20%;display:block"></div>
+<figcaption style="font-size:13px;letter-spacing:.04em;color:#B9CAC4">Zina Wilde</figcaption>
+</figure>
+<div class="rv" style="flex:1 1 440px;display:flex;flex-direction:column;gap:22px">
+<p class="eyebrow">Your host</p>
+<h2 class="hstroke" style="margin:0;font-size:clamp(44px,5.6vw,80px);line-height:1;letter-spacing:-.03em">Zina Wilde</h2>
+<p style="margin:0;font-size:14px;font-weight:650;letter-spacing:.12em;text-transform:uppercase;color:#D78B46">Actress, writer, producer, traveler and creator of EU Zina.</p>
+<div class="lead" style="display:flex;flex-direction:column;gap:18px">
+<p>Zina started these trips because she believes some of life's most important experiences happen when we step outside our routines and into the world.</p>
+<p>Since then, strangers have become friends. Friends have become roommates. Guests have returned for trip after trip.</p>
+<p>What started as travel has become something closer to a traveling family.</p>
+</div>
+<p style="margin:6px 0 0;font-family:'Manrope',sans-serif;font-weight:300;font-size:clamp(24px,2.4vw,32px)">Tokyo is the next chapter.</p>
+<div style="padding-top:6px"><a class="btn ghost cta-full" data-cal href="https://calendly.com/zinawilde/mexico-2027?utm_source=tokyo_landing&amp;utm_medium=website" target="_blank" rel="noopener">Schedule my call with Zina<svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 8h10M8.5 3.5 13 8l-4.5 4.5"/></svg></a></div>
+</div>
+</section>
+
+<section id="join" style="position:relative;overflow:clip;background:#0D3034">
+<img class="bg" src="assets/hero-rooftop-1000.webp" srcset="assets/hero-rooftop-1000.webp 1000w, assets/hero-rooftop-1360.webp 1360w" sizes="100vw" width="1360" height="768" alt="" aria-hidden="true" loading="lazy" decoding="async" style="object-position:80% 30%;opacity:.28;filter:blur(3px) saturate(120%)">
+<div aria-hidden="true" style="position:absolute;inset:0;background:linear-gradient(180deg,#061D20 0%,rgba(6,29,32,.6) 40%,#061D20 100%)"></div>
+<div class="wrap" style="position:relative;padding-top:clamp(96px,12vw,160px);padding-bottom:clamp(96px,12vw,160px)">
+<div class="glass rvg" style="display:flex;flex-wrap:wrap;gap:48px 80px;padding:clamp(32px,5vw,64px);border-radius:32px;background:rgba(13,48,52,.5)">
+<span class="sheen" aria-hidden="true"></span>
+<div style="flex:1 1 400px;display:flex;flex-direction:column;gap:22px">
+<p class="eyebrow">The investment</p>
+<h2 class="hstroke" style="margin:0;font-size:clamp(34px,4vw,54px);line-height:1.05;letter-spacing:-.025em">Six days in Tokyo and Hakone, hosted by Zina Wilde.</h2>
+<div class="prices">
+<div class="price"><p class="plabel">Single room</p><p class="pnum">$5,300</p><p class="punit">per person · coming alone</p></div>
+<div class="price"><p class="plabel">Double room</p><p class="pnum">$4,900</p><p class="punit">per person · with a partner</p></div>
+</div>
+<p style="margin:0;font-size:16px;color:#B9CAC4">Payment plans are available.</p>
+<div style="padding-top:8px;display:flex;flex-wrap:wrap;align-items:center;gap:14px">
+<div class="pill" style="backdrop-filter:none;-webkit-backdrop-filter:none"><span class="dot glow" aria-hidden="true"></span><span><span data-spots>10</span> spots left</span></div>
+<a class="btn cta-full" data-cal href="https://calendly.com/zinawilde/mexico-2027?utm_source=tokyo_landing&amp;utm_medium=website" target="_blank" rel="noopener" style="min-height:56px;padding:0 30px;font-size:16px">Reserve your spot<svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 8h10M8.5 3.5 13 8l-4.5 4.5"/></svg></a>
+</div>
+</div>
+<div style="flex:1 1 340px;display:flex;flex-direction:column">
+<h3 style="margin:0 0 12px;font-size:13px;font-weight:650;letter-spacing:.2em;text-transform:uppercase;color:#B9CAC4">What’s included</h3>
+<ul id="included" style="margin:0;padding:0;list-style:none;border-bottom:1px solid rgba(185,202,196,.22)"><li style="display:flex;align-items:center;gap:16px;padding:20px 0;border-top:1px solid rgba(185,202,196,.22);font-size:18px"><span class="dot" aria-hidden="true" style="box-shadow:none"></span>Five nights in a luxury Tokyo hotel</li><li style="display:flex;align-items:center;gap:16px;padding:20px 0;border-top:1px solid rgba(185,202,196,.22);font-size:18px"><span class="dot" aria-hidden="true" style="box-shadow:none"></span>All meals</li><li style="display:flex;align-items:center;gap:16px;padding:20px 0;border-top:1px solid rgba(185,202,196,.22);font-size:18px"><span class="dot" aria-hidden="true" style="box-shadow:none"></span>Planned experiences in Tokyo and Hakone</li></ul>
+<p style="margin:18px 0 0;font-size:15px;color:#B9CAC4">All you cover is the flight. That’s it.</p>
+</div>
+</div>
+</div>
+</section>
+</main>
+
+<footer style="border-top:1px solid rgba(185,202,196,.16)">
+<div class="wrap" style="padding-top:40px;padding-bottom:40px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:20px">
+<img src="assets/eu-zina-logo.svg" alt="EU Zina" width="104" height="33" loading="lazy" style="width:104px;height:auto;display:block">
+<p style="margin:0;font-size:13px;font-weight:650;letter-spacing:.16em;text-transform:uppercase;color:#B9CAC4">EU Zina · Tokyo, Japan</p>
+</div>
+</footer>
+
+<script>
+{
+  /* ===== Edit these two values ===== */
+  const CALENDLY_URL = 'https://calendly.com/zinawilde/mexico-2027?utm_source=tokyo_landing&utm_medium=website';
+  const SPOTS_LEFT = 10;                                  // update as seats sell
+  /* ================================= */
+
+  document.querySelectorAll('[data-cal]').forEach(a => { a.href = CALENDLY_URL; });
+  document.querySelectorAll('[data-spots]').forEach(s => { s.textContent = SPOTS_LEFT; });
+
+}
+</script>
+</body>
+</html>
